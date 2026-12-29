@@ -43,6 +43,7 @@ Typst 把「标记语言 + 脚本语言 + 数学排版」合成一套系统：�
 | 写规范版式的标准文书（通知、申请、说明、函件等） | `assets/templates/zh-standard.typ` | [10-范例库](references/10-范例库.md) §4 |
 | 电子杂志风长文 / 深度报告（暖纸主题、大引用、数据大字报） | `assets/templates/zh-magazine.typ` | [12-版式设计](references/12-版式设计.md) §2、§6 |
 | **测验卷、练习册、备考指南、题库**（填空横线、题干、选项、答案表） | [13-测验与练习](references/13-测验与练习.md) | [05-表格图表](references/05-表格图表.md)、[12-版式设计](references/12-版式设计.md) §6.11 |
+| **备考冲刺讲义 / 考试复习手册**（2 小时计划、速记卡、口诀、陷阱、自测、主观题、总表、模拟卷、答案解析） | `assets/templates/zh-exam-handbook.typ`（双字族：顶层思源版 / classic/ 方正版） | [13-测验与练习](references/13-测验与练习.md) §7、[10-范例库](references/10-范例库.md) §4 |
 | 瑞士国际主义风 16:9 幻灯片（单锚点色、直角纯色、16 列栅格） | `assets/templates/zh-swiss-slides.typ` | [12-版式设计](references/12-版式设计.md) §2.2、§6.10 |
 | 学位论文（封面/声明/中英文摘要/目录/章节/三线表/文献） | `assets/templates/zh-thesis.typ` | [10-范例库](references/10-范例库.md) §4、[12-版式设计](references/12-版式设计.md) §6.9 |
 
@@ -105,7 +106,7 @@ Typst 把「标记语言 + 脚本语言 + 数学排版」合成一套系统：�
 如@tab:demo 所示，数据符合预期。
 ```
 
-这份骨架没有封面、目录和文献；需要完整成品时，**双版本并存**：顶层 `assets/templates/` 是同名 13 套思源字族版（可商用），`assets/templates/classic/` 是原方正字族版（个人自用）。两个版本都不得删除或互相覆盖；**选版按工作流第 0 步（本机自用默认方正版；全新部署先探测字体，无方正字体则思源版）**；字族映射见 [03-中文排版](references/03-中文排版.md) §2.1 与 [12-版式设计](references/12-版式设计.md) §3。
+这份骨架没有封面、目录和文献；需要完整成品时，**双版本并存**：顶层 `assets/templates/` 是同名 14 套思源字族版（可商用），`assets/templates/classic/` 是原方正字族版（个人自用）。两个版本都不得删除或互相覆盖；**选版按工作流第 0 步（本机自用默认方正版；全新部署先探测字体，无方正字体则思源版）**；字族映射见 [03-中文排版](references/03-中文排版.md) §2.1 与 [12-版式设计](references/12-版式设计.md) §3。
 
 ## 三模式速查
 
@@ -319,6 +320,7 @@ Typst 是编程排版语言，能用代码知道位置和尺寸，就不该退�
 | 瑞士国际主义风 16:9 幻灯片 | `assets/templates/zh-swiss-slides.typ` | 960×540pt、单锚点色 4 预设、黑体单族双版本：顶层思源黑体版（可商用）/ classic/ 兰亭黑自用版、直角纯色、S01–S21 登记骨架、页眉页脚 chrome；见 12 §2.2、§6.10 |
 | 学位论文初稿 | `assets/templates/zh-thesis.typ` | 封面/声明/中英文摘要/目录/章节正文/致谢/GB/T 7714 文献；黑宋混排双版本：顶层思源版（可商用）/ classic/ 方正原版 + 仿宋块 Times；见 12 §6.9 |
 | 学习笔记 / 课程讲义 / 读书笔记 | `assets/templates/zh-notebook.typ` | 定理/定义/证明环境、笔记卡、概念卡、复习自测卡、章扉；3 套主题；双字族版本；组件细节见 [13-测验与练习](references/13-测验与练习.md) §5 与 12 §6.11 |
+| 期末冲刺讲义 / 考试复习手册 | `assets/templates/zh-exam-handbook.typ` | 2 小时计划表、章节速记卡/口诀框/易错陷阱框、自测题（答案解析印题下）、主观题卡（采分点 + 三段式）、速记总表、全真模拟卷、10 列答案速查与两栏逐题解析；自动页码目录与 PDF 书签；暖纸 + 朱红 + 金褐单主题；双字族版本；见 [13-测验与练习](references/13-测验与练习.md) §7 |
 | 课程表 / 值班表 / 周计划 | `assets/templates/zh-timetable.typ` | A4 横版节次网格、课程类型色块、图例；`COURSES`/`SLOTS`/`DAYS` 数据驱动；双字族版本 |
 | 小红书风知识卡 / 要点卡 | `assets/templates/zh-social-card.typ` | 3:5 一页一卡：封面组件、编号胶囊标题、要点卡、页脚 chrome；3 套主题；PNG 导出即发 |
 
@@ -397,10 +399,10 @@ Typst 是编程排版语言，能用代码知道位置和尺寸，就不该退�
 10. [10-范例库](references/10-范例库.md)：可直接编译的完整范例与拆解。
 11. [11-写作规范](references/11-写作规范.md)：结构、标题、图表、数字、单位、标点、文献、AI 写作注意。
 12. [12-版式设计](references/12-版式设计.md)：设计五步、杂志/瑞士主题 token、双版本并存目录（顶层思源默认 / classic/ 自用）与字族映射、字号音阶、行长行高、8pt 网格、版式骨架库、反模式、打磨与评审、Typst 版式坑。
-13. [13-测验与练习](references/13-测验与练习.md)：测验卷/练习册/备考指南体裁——填空横线 `blank()` 组件、题干组件、选项排版、答案表、提示框字位分离（标题黑体位+内容楷体位）、组卷检查清单。
+13. [13-测验与练习](references/13-测验与练习.md)：测验卷/练习册/备考指南体裁——填空横线 `blank()` 组件、题干组件、选项排版、答案表、提示框字位分离（标题黑体位+内容楷体位）、组卷检查清单；§7 备考冲刺讲义模板 `zh-exam-handbook.typ` 的组件与用法。
 14. [14-简历版式与自适应](references/14-简历版式与自适应.md)：6 套 Universe 简历模板的原始仓库学习拆解、四类互补骨架、layout/measure 自适应配平、对比度守卫、中英双语与选版决策树；附中文一页简历墨迹配平、孤行/拆词 `#box`、仿宋西文回退与多岗位单分支配置实战（§7），以及复刻既有版式、流式正文改造、单栏对齐、Typst 机制坑与多版本收敛（§8）。
 
-模板：`assets/templates/zh-report.typ`（技术报告）、`zh-standard.typ`（标准文书）、`zh-paper.typ`（学术论文）、`zh-slides.typ`（幻灯片）、`zh-thesis.typ`（学位论文）、`zh-magazine.typ`（电子杂志长文）、`zh-swiss-slides.typ`（瑞士风幻灯片）、`zh-notebook.typ`（学习笔记/讲义）、`zh-timetable.typ`（课程表/周计划，A4 横版）、`zh-social-card.typ`（社媒图文卡，3:5）、`zh-cv-timeline.typ`（时间轴单栏简历，已并入 ATS 友好特性）、`zh-cv-data.typ`（数据驱动双栏简历）、`zh-cv-sidebar.typ`（彩色侧栏双栏简历）。每套模板在 `assets/templates/classic/` 下有同名方正字族自用版。
+模板：`assets/templates/zh-report.typ`（技术报告）、`zh-standard.typ`（标准文书）、`zh-paper.typ`（学术论文）、`zh-slides.typ`（幻灯片）、`zh-thesis.typ`（学位论文）、`zh-magazine.typ`（电子杂志长文）、`zh-swiss-slides.typ`（瑞士风幻灯片）、`zh-notebook.typ`（学习笔记/讲义）、`zh-exam-handbook.typ`（备考冲刺讲义/考试复习手册）、`zh-timetable.typ`（课程表/周计划，A4 横版）、`zh-social-card.typ`（社媒图文卡，3:5）、`zh-cv-timeline.typ`（时间轴单栏简历，已并入 ATS 友好特性）、`zh-cv-data.typ`（数据驱动双栏简历）、`zh-cv-sidebar.typ`（彩色侧栏双栏简历）。每套模板在 `assets/templates/classic/` 下有同名方正字族自用版。
 
 **简历选版**：ATS/自动筛选或经历密集需时间线 → `zh-cv-timeline`（单栏、`ligatures:false`）；一份数据生成多份定制 → `zh-cv-data`；有头像/技能标签面向人眼初筛 → `zh-cv-sidebar`。三套共用七主题 `THEME = "teal" | "ivory" | "clay" | "pine" | "graphite" | "print" | "bloom"`（色值取自 golixp 原库主题），均支持 `LANG = "zh" | "en"` 与内容自适应，行距 `0.65em`（实测 1.25–1.55 倍）、列表项距 `6pt`，内容增减不靠手工配平；详见 [14-简历版式与自适应](references/14-简历版式与自适应.md)。
 脚本：`scripts/typst_build.py`（编译/导出 PNG）、`scripts/typst_lint.py`（中文排版预检）、`scripts/typst_doctor.py`（环境与字体体检，只读）。

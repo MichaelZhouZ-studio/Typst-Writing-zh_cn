@@ -37,7 +37,7 @@
 |---|---|---|
 | 主技能文件 | [`SKILL.md`](SKILL.md) | 五条原则、任务路由表、最小可用骨架、三模式速查、中文排版默认值、十四条硬规则、六步工作流、报错急救表、包选型、交付前检查清单 |
 | 专题参考（13 份） | [`references/`](references/) | 从语言语法到版式设计与编译排错，按需查阅，不必通读 |
-| 中文模板（13 套） | [`assets/templates/`](assets/templates/) | 均可直接编译，改内容即用；含学位论文、电子杂志长文、瑞士风幻灯片、学习笔记讲义、课程表、社媒图文卡，以及 3 套互补的简历骨架（共用七主题） |
+| 中文模板（14 套） | [`assets/templates/`](assets/templates/) | 均可直接编译，改内容即用；含学位论文、电子杂志长文、瑞士风幻灯片、学习笔记讲义、备考冲刺讲义、课程表、社媒图文卡，以及 3 套互补的简历骨架（共用七主题） |
 | 辅助脚本（3 个） | [`scripts/`](scripts/) | 编译导出、中文排版预检、环境与字体体检 |
 
 ## 安装
@@ -126,6 +126,7 @@ python scripts/typst_lint.py 文档.typ --no-fonts       # 跳过字体安装检
 | `zh-swiss-slides.typ` | 瑞士风幻灯片（16:9） | 思源（可商用）`assets/templates/zh-swiss-slides.typ`／自用 `assets/templates/classic/zh-swiss-slides.typ` | 960×540pt 八页；4 套单锚点色（`ikb` / `lemon` / `lemon-green` / `safety-orange`）；黑体单族双版本：顶层思源黑体版（可商用）/ classic/ 兰亭黑自用版、直角纯色、16 列栅格；设计规则与 S01–S21 骨架见 [12-版式设计](references/12-版式设计.md) |
 | `zh-slides.typ` | 幻灯片（16:9） | 思源（可商用）`assets/templates/zh-slides.typ`／自用 `assets/templates/classic/zh-slides.typ` | 不依赖第三方包；双版本：顶层思源黑体版（可商用）/ classic/ 方正兰亭黑自用版（+ Arial） |
 | `zh-notebook.typ` | 学习笔记/讲义 | 思源（可商用）`assets/templates/zh-notebook.typ`／自用 `assets/templates/classic/zh-notebook.typ` | 定理/定义/证明环境（计数器编号）、左色条笔记卡、概念卡、复习自测卡、章扉；3 套主题 `THEME` 换肤；双版本：顶层思源版（可商用）/ classic/ 方正版（书宋/黑体/楷体/小标宋） |
+| `zh-exam-handbook.typ` | 备考冲刺讲义/考试复习手册 | 思源（可商用）`assets/templates/zh-exam-handbook.typ`／自用 `assets/templates/classic/zh-exam-handbook.typ` | 2 小时冲刺讲义：封面双框水印印章、自动页码目录与图例、2 小时计划表、章节速记卡/口诀框/易错陷阱框、章节自测（答案解析印题下）、主观题卡（采分点 + 三段式框架）、速记总表、全真模拟卷、10 列答案速查与两栏逐题解析；自动登记目录页码与 PDF 书签；暖纸 + 朱红 + 金褐单主题；双版本：顶层思源版（可商用）/ classic/ 方正版（书宋/黑体/楷体/小标宋/大标宋，靠换字族做强调） |
 | `zh-timetable.typ` | 课程表/周计划（A4 横版） | 思源（可商用）`assets/templates/zh-timetable.typ`／自用 `assets/templates/classic/zh-timetable.typ` | 节次 × 星期网格、课程类型色块（讲授/实验/研讨/体育/其他）、图例行；`COURSES`/`SLOTS`/`DAYS` 数据驱动；双版本：顶层思源黑体版 / classic/ 兰亭黑版 |
 | `zh-social-card.typ` | 社媒图文卡（3:5） | 思源（可商用）`assets/templates/zh-social-card.typ`／自用 `assets/templates/classic/zh-social-card.typ` | 小红书风知识卡：封面（tagline/作者胶囊）、编号胶囊标题、要点卡、页脚 chrome；3 套主题；一页一卡，`--ppi 150` 导 PNG 即发；双版本：顶层思源黑体字重分层 / classic/ 兰亭黑换族 |
 | `zh-cv-timeline.typ` | 时间轴单栏简历（含 ATS 友好） | 思源 `assets/templates/zh-cv-timeline.typ`／自用 `assets/templates/classic/zh-cv-timeline.typ` | 日期左栏 + 圆点节点；`layout`/`measure` 按实测日期宽度决定时间轴或窄栏降级；`ligatures: false` 防 ATS 误读（原 ATS 模板已并入）；七主题、中英双语 |
@@ -151,7 +152,7 @@ python scripts/typst_lint.py 文档.typ --no-fonts       # 跳过字体安装检
 | [`10-范例库.md`](references/10-范例库.md) | 可直接编译的完整范例与拆解 |
 | [`11-写作规范.md`](references/11-写作规范.md) | 结构、标题、图表、数字、单位、标点、文献、AI 写作注意 |
 | [`12-版式设计.md`](references/12-版式设计.md) | 设计五步、杂志/瑞士主题 token、双版本并存（顶层思源可商用 / classic/ 自用）与字族映射、字号音阶、行长行高、8pt 网格、版式骨架库、反模式、打磨评审与 Typst 版式坑 |
-| [`13-测验与练习.md`](references/13-测验与练习.md) | 测验卷/练习册/备考指南体裁：填空横线组件、题干组件、选项排版、答案表、提示框字位分离、组卷检查清单 |
+| [`13-测验与练习.md`](references/13-测验与练习.md) | 测验卷/练习册/备考指南体裁：填空横线组件、题干组件、选项排版、答案表、提示框字位分离、组卷检查清单；§7 备考冲刺讲义模板 `zh-exam-handbook.typ`（速记卡、口诀、陷阱、自测、主观题、总表、模拟卷与答案解析） |
 | [`14-简历版式与自适应.md`](references/14-简历版式与自适应.md) | 6 套 Universe 简历模板原始仓库学习拆解、四类骨架与自适应配平原则、选版决策树、反模式；§7 中文一页简历墨迹配平、孤行/拆词 `#box`、仿宋西文回退、多岗位单分支配置；§8 复刻既有版式与流式正文改造、单栏对齐、Typst 机制坑、多版本收敛 |
 | [`typst-tutorial.typ`](tutorial/typst-tutorial.typ) | Typst 入门教程（Typst 写成，源码即示例）：快速上手 + 基础文档 + 学术写作 + Word→Typst 对照速查（四部分完整） |
 
@@ -168,7 +169,7 @@ typst-writing/
 │   ├── …
 │   └── 14-简历版式与自适应.md
 ├── assets/
-│   └── templates/            # 13 套中文模板 + refs.bib（每套含 classic/ 方正版）
+│   └── templates/            # 14 套中文模板 + refs.bib（每套含 classic/ 方正版）
 └── scripts/
     ├── typst_build.py        # 编译 PDF / 导出 PNG
     ├── typst_lint.py         # 中文排版预检
