@@ -34,7 +34,7 @@ Scenarios covered: course papers, academic papers, technical reports, theses, ma
 | Item | Where | Notes |
 |---|---|---|
 | Main skill file | [`SKILL.md`](SKILL.md) | Five principles, task routing table, minimal starter, three-mode cheat sheet, Chinese typography defaults, fourteen hard rules, six-step workflow, error first-aid table, package selection, pre-delivery checklist |
-| Topic references (13) | [`references/`](references/) | From syntax to layout design and debugging; read on demand, not cover to cover |
+| Topic references (15) | [`references/`](references/) | From syntax to layout design and debugging; read on demand, not cover to cover |
 | Chinese templates (14) | [`assets/templates/`](assets/templates/) | All compile as-is; replace the content and go — including thesis, magazine-style long read, Swiss-style slides, study notes, and exam-cram handbooks |
 | Helper scripts (3) | [`scripts/`](scripts/) | Build/export, pre-compile typography lint, and environment/font checkup |
 
@@ -147,6 +147,7 @@ Each template's header comment documents its parameters and required fonts; fiel
 | [`12-版式设计.md`](references/12-版式设计.md) | Five-step design process, magazine/Swiss theme tokens, dual-version directories (top-level Source Han commercial-OK / classic/ personal) and font mapping, type scale, measure and leading, 8pt spacing, layout skeletons, anti-patterns, polish and critique, Typst layout pitfalls |
 | [`14-简历版式与自适应.md`](references/14-简历版式与自适应.md) | Study breakdown of six Universe CV packages and their source repos, three complementary skeletons sharing a seven-theme registry, `layout`/`measure` adaptation, selection guide and anti-patterns; §7 one-page CV balancing and multi-role config; §8 replicating an existing layout, flow-based body, single-column alignment, Typst pitfalls, multi-version convergence |
 | [`13-测验与练习.md`](references/13-测验与练习.md) | Quiz/workbook/exam-prep genre: fill-in blank component, question stems, options layout, answer tables, callout font-slot separation, quiz checklist |
+| [`15-笔记读本与书籍版式.md`](references/15-笔记读本与书籍版式.md) | Book-style layouts for notes, readers and exam papers: three-part book structure and per-chapter numbering, full-bleed covers and full-page chapter covers, part pages with TOC part bands, `outline.entry` dotted TOC, semantic×skin callout boxes, data-driven poem blocks (short/long auto-layout, ruby, notes), exam state machine with auto-column options, floating-label solution boxes and seal lines, side-by-side comparison cards; Typst 0.15.2 pitfalls and source/licence boundaries |
 | [`typst-tutorial.typ`](tutorial/typst-tutorial.typ) | Typst beginner tutorial (written in Typst, source is the example): quick start + basic documents + academic writing + Word→Typst cheat sheet (all four parts complete) |
 
 ## Repository layout
@@ -157,10 +158,10 @@ typst-writing/
 ├── README.md                 # Chinese README
 ├── README.en.md              # English README (this file)
 ├── LICENSE                   # MIT license + third-party and font notices
-├── references/               # 13 topic references
+├── references/               # 15 topic references
 │   ├── 01-语言与语法.md
 │   ├── ...
-│   └── 12-版式设计.md
+│   └── 15-笔记读本与书籍版式.md
 ├── assets/
 │   └── templates/            # 14 Chinese templates + refs.bib
 └── scripts/
@@ -189,7 +190,7 @@ Original content in this repository (`SKILL.md`, `references/`, the Python scrip
 Three boundaries, spelled out in the third-party notices inside [LICENSE](LICENSE):
 
 - **No fonts are bundled.** Templates only name fonts; install them yourself and make sure your license covers your use. Founder (Fangzheng) families are free for personal, non-commercial use under the Founder Home Edition EULA; commercial use needs a purchased license. Founder's official free-for-commercial set covers only the Simplified Chinese 书宋 / 楷体 / 仿宋 / 黑体, while these templates use their GBK variants — confirm with Founder before assuming they are free. 小标宋, 大标宋 and the 兰亭 families are not in that free set. Source Han Serif/Sans are SIL OFL 1.1.
-- **Methodology is attributed.** The layout-design reference draws on [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) (AGPL-3.0) and [huashu-design](https://github.com/alchaincyf/huashu-design) (MIT); the thesis template follows the structure of [pkuthss-typst](https://github.com/pku-typst/pkuthss-typst) (MIT). These are methodology- and structure-level references; all code was rewritten in Typst, with no source or prose copied. Chinese terminology follows the [Typst Chinese guide](https://typst.dev/) (MIT). The study-notebook, timetable, and social-card templates draw genre ideas from chengsi, lambda-notes, neat-timetable (AGPL-3.0) and rewind-note at the idea level only; all code is independently written — see the source table in `LICENSE`.
+- **Methodology is attributed.** The layout-design reference draws on [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) (AGPL-3.0) and [huashu-design](https://github.com/alchaincyf/huashu-design) (MIT); the thesis template follows the structure of [pkuthss-typst](https://github.com/pku-typst/pkuthss-typst) (MIT). These are methodology- and structure-level references; all code was rewritten in Typst, with no source or prose copied. Chinese terminology follows the [Typst Chinese guide](https://typst.dev/) (MIT). The study-notebook, timetable, and social-card templates draw genre ideas from chengsi, lambda-notes, neat-timetable (AGPL-3.0) and rewind-note at the idea level only; all code is independently written — see the source table in `LICENSE`. The notes/reader/exam layouts in `references/15-笔记读本与书籍版式.md` draw design ideas from inelegant-note (no licence declared), shiyin-reader (MIT), ezexam (AGPL-3.0) and punipo-text-lab (MIT); all code is independently written, with no source, fonts or image assets copied — see the source table in `LICENSE`.
 - **Packages are fetched, not vendored.** `@preview` packages such as `pointless-size:0.1.2` (MIT) are downloaded by Typst's package manager on first compile and keep their own licenses.
 
 Provided "as is" under MIT, with no legal advice implied; verify font and third-party licensing before commercial or published use.

@@ -62,6 +62,11 @@ SOFTWARE.
 | metronic | https://github.com/patrixr/metronic-cv | MIT | `zh-cv-sidebar.typ` 参考其彩色侧栏分区双栏与前景色按背景亮度切换思想；代码与示例独立编写 |
 | grotesk-cv | https://github.com/AsiSkarp/grotesk-cv | Unlicense | `zh-cv-data.typ` 与 `references/14` 参考其集中配置、章节清单编排与多语言字典思想；**未采纳**其 2pt 同色提示词注入；代码与示例独立编写 |
 | impressive-impression | https://github.com/JeppeKlitgaard/impressive-impression | MIT | `zh-cv-sidebar.typ` 参考其主题 helper 与按标题实测宽度画延展横线思想；代码、示例与头像位独立实现，未分发其字体或示例图片 |
+| inelegant-note | 本地收集的模板源码（未附公开地址） | 仓库未附 LICENSE（未声明许可） | `references/15-笔记读本与书籍版式.md` 仅参考版式结构思想（封面 65/4/11/6/14 行比例、章扉、部分页与目录分卷条、`outline.entry` 点线目录、panel/line 两套框皮肤、三段式页码与按章编号）；未复制源码、模板文本、字体或馆藏/博物馆图片，代码独立编写 |
+| shiyin-reader | https://typst.app/universe/package/shiyin-reader | MIT | `references/15-笔记读本与书籍版式.md` §5 参考其数据驱动读本结构、短/长诗按栏宽自适应、注释线与附录组织、结构×色板两层主题思想；未复制源码与示例文本，未分发其字体或内容 |
+| ezexam | https://typst.app/universe/package/ezexam | AGPL-3.0 | `references/15-笔记读本与书籍版式.md` §6 仅借鉴设计模式与交互思想（模式状态机、题号悬挂缩进、选项 4→2→1 自动分列、试卷头部组件、弥封线、答案解析悬浮标签、按套统计共 N 页）；未复制、未翻译其源码或文档原文，Typst 代码独立编写 |
+| punipo-text-lab | https://typst.app/universe/package/punipo-text-lab | MIT | `references/15-笔记读本与书籍版式.md` §7 参考其并排对比卡结构与码点/UTF-16/字素簇度量展示思路；代码独立编写 |
+| theorion / zebraw / cuti | https://typst.app/universe | MIT | `references/15-笔记读本与书籍版式.md` §8 作为可选包用法提示；本仓库代码不依赖它们，未分发其源码 |
 | GB/T 7714 等信息与文献标准 | — | 标准文本本身受版权保护，不随本仓库分发 | 仅引用标准编号与格式要求 |
 
 关于 guizang-ppt-skill（AGPL-3.0）的特别说明：本仓库对它的使用限于方法论层面的
@@ -70,6 +75,13 @@ SOFTWARE.
 仓库整体采用 MIT。如果你要把 guizang-ppt-skill 的代码或文档原文引入本仓库，相应
 文件必须改为 AGPL-3.0 并保留其版权声明。具体的触发条件与需要改动的位置，见
 README 的「给后续维护者：什么情况下要改许可」一节。
+
+关于 ezexam（AGPL-3.0）与 inelegant-note（未声明许可）的特别说明：`references/15`
+对二者只在方法论层面参考，所有 Typst 代码均为本仓库独立编写，未复制、未翻译其源码
+或文档原文，也未引入其字体、示例文本或馆藏图片。ezexam 的 AGPL-3.0 义务针对其自身
+作品；若要把 ezexam 的代码或文档原文引入本仓库，相关文件必须改为 AGPL-3.0 并保留
+其版权声明。inelegant-note 未授予任何许可，因此除思想与事实性版式参数外不得复制其
+表达；如需复用其素材，请先取得权利人许可。
 
 --------------------------------------------------------------------------------
 3. 字体：只写字体名，不分发字体文件
